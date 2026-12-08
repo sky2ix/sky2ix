@@ -1,7 +1,5 @@
 # Hi, ☕
-Tja, dass das hier jemand sieht ist ziemlich unwarscheinlich, da ich sowieso so gut wie nie aktiv bin.
-
-Joa, ich mache hier und da ein paar Sachen im Internet. 😼
+schön, dass du hier bist. Ich bin kein Dev, ich mache nur hier und da Sachen im Internet. 😼
 
 **Discord:** .sky_22.
 <br>
@@ -15,7 +13,7 @@ Joa, ich mache hier und da ein paar Sachen im Internet. 😼
 
 <p align="center">
   <a href="https://try2site.neocities.org" target="_blank">
-    <img src="https://img.shields.io/badge/My-Website-4B4B4B?style=for-the-badge&labelColor=7B1DB9&logo=&logoColor=white" alt="My Website"" alt="My Website">
+    <img src="https://img.shields.io/badge/My-Website-4B4B4B?style=for-the-badge&labelColor=7B1DB9&logo=&logoColor=white" alt="My Website"" alt="My Website [kommt irgendwann wieder]">
   </a>
 </p>
 
